@@ -1,0 +1,304 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f8fb;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #087e8b;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d1f5f5;
+}
+
+button {
+    background: #087e8b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #05616b;
+}
+
+nav button {
+    background: white;
+    color: #087e8b;
+}
+
+/* Hero */
+.hero {
+    min-height: 350px;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #dff5f5, #eff8fc);
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #087e8b;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+/* Services */
+.section-title {
+    text-align: center;
+    margin: 35px 0 25px;
+    color: #087e8b;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px 7%;
+}
+
+.service-card {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    font-size: 35px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+.about {
+    background: white;
+    margin: 35px 7%;
+    padding: 35px;
+    text-align: center;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.about h2 {
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+/* Forms */
+.form-container {
+    background: white;
+    max-width: 450px;
+    margin: 45px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.registration-form {
+    max-width: 550px;
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+.form-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.form-container label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+    color: #444;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 13px;
+    margin-top: 7px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #087e8b;
+    box-shadow: 0 0 4px rgba(8,126,139,0.25);
+}
+
+textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.form-container form button,
+.form-container > button {
+    width: 100%;
+    margin-top: 22px;
+    font-weight: bold;
+}
+
+.form-container p {
+    text-align: center;
+    margin-top: 18px;
+    line-height: 1.5;
+}
+
+.form-container a {
+    color: #087e8b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Appointments */
+.appointment-list {
+    max-width: 850px;
+    margin: 20px auto 50px;
+    padding: 0 20px;
+}
+
+.appointment-card {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 5px solid #087e8b;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.appointment-card h3 {
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+.appointment-card p {
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.cancel-btn {
+    background: #dc3545;
+    margin-top: 12px;
+}
+
+.cancel-btn:hover {
+    background: #a71d2a;
+}
+
+/* Patient Profile */
+.profile-container {
+    max-width: 550px;
+}
+
+.profile-row {
+    padding: 13px 5px;
+    border-bottom: 1px solid #eee;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.profile-row strong {
+    color: #087e8b;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #087e8b;
+    color: white;
+    margin-top: 40px;
+}
+
+/* Utility */
+.hidden {
+    display: none !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .services {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    .form-container {
+        margin: 25px 12px;
+        padding: 20px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
